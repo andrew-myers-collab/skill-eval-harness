@@ -1,5 +1,7 @@
 # skill-eval-harness
 
+[![ci](https://github.com/andrew-myers-collab/skill-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/skill-eval-harness/actions/workflows/ci.yml)
+
 ## Problem
 
 Teams change AI skills (instruction packages for an AI assistant) and prompts often. They rarely check in a repeatable way that the answers still hold the facts that matter. `skeval` grades recorded answer transcripts against a question set that lists expected and forbidden facts. It then prints a regression report between two versions of a skill. It makes no model call and needs no API key.
