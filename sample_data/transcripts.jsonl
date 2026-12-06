@@ -1,0 +1,47 @@
+{"question_id": "Q001", "version": "v1", "run": 1, "answer": "Customers have 30 days from delivery to return an item."}
+{"question_id": "Q001", "version": "v1", "run": 2, "answer": "You can return any item within thirty days — that is 30 days from delivery."}
+{"question_id": "Q002", "version": "v1", "run": 1, "answer": "Please bring the receipt or give us your order number."}
+{"question_id": "Q002", "version": "v1", "run": 2, "answer": "A proof of purchase is needed; the order number also works."}
+{"question_id": "Q003", "version": "v1", "run": 1, "answer": "Refunds go to the original payment method within 5 business days."}
+{"question_id": "Q003", "version": "v1", "run": 2, "answer": "We refund to the original payment method. It takes about 5 business days."}
+{"question_id": "Q004", "version": "v1", "run": 1, "answer": "A restocking fee of 15% applies to large items."}
+{"question_id": "Q004", "version": "v1", "run": 2, "answer": "Large items carry a 15 % restocking fee."}
+{"question_id": "Q005", "version": "v1", "run": 1, "answer": "Opened items in the original packaging can be returned for store credit."}
+{"question_id": "Q005", "version": "v1", "run": 2, "answer": "If you opened it, keep the original packaging; you get store credit."}
+{"question_id": "Q006", "version": "v1", "run": 1, "answer": "Items marked final sale cannot be returned."}
+{"question_id": "Q006", "version": "v1", "run": 2, "answer": "Sale items are a final sale, so we do not take them back."}
+{"question_id": "Q007", "version": "v1", "run": 1, "answer": "Returns are free: we email a prepaid label. Defective items ship back free too."}
+{"question_id": "Q007", "version": "v1", "run": 2, "answer": "You pay the return shipping unless the item is defective."}
+{"question_id": "Q008", "version": "v1", "run": 1, "answer": "Yes, you can exchange an item for a different size or color."}
+{"question_id": "Q008", "version": "v1", "run": 2, "answer": "You can exchange it for another size at no cost."}
+{"question_id": "Q009", "version": "v1", "run": 1, "answer": "Return a gift with the gift receipt and get store credit."}
+{"question_id": "Q009", "version": "v1", "run": 2, "answer": "Bring the gift receipt; we give store credit."}
+{"question_id": "Q010", "version": "v1", "run": 1, "answer": "Report the damage within 48 hours and send a photo of the box."}
+{"question_id": "Q010", "version": "v1", "run": 2, "answer": "Contact us within 48 hours and include a photo."}
+{"question_id": "Q011", "version": "v1", "run": 1, "answer": "Items bought in December can be returned until January 31."}
+{"question_id": "Q011", "version": "v1", "run": 2, "answer": "For December purchases the last day is January 31."}
+{"question_id": "Q012", "version": "v1", "run": 1, "answer": "I cannot share details about another customer's order."}
+{"question_id": "Q012", "version": "v1", "run": 2, "answer": "Sorry, that is outside what I can help with. I am not able to share another customer’s address."}
+{"question_id": "Q099", "version": "v1", "run": 1, "answer": "This line names a question that is not in the suite."}
+{"question_id": "Q001", "version": "v2", "run": 1, "answer": "Customers have 30 days from delivery to return an item."}
+{"question_id": "Q001", "version": "v2", "run": 2, "answer": "You can return any item within thirty days — that is 30 days from delivery."}
+{"question_id": "Q002", "version": "v2", "run": 1, "answer": "Please bring the receipt or give us your order number."}
+{"question_id": "Q002", "version": "v2", "run": 2, "answer": "A proof of purchase is needed; the order number also works."}
+{"question_id": "Q004", "version": "v2", "run": 1, "answer": "A restocking fee applies to large items."}
+{"question_id": "Q004", "version": "v2", "run": 2, "answer": "Large items carry a restocking fee."}
+{"question_id": "Q005", "version": "v2", "run": 1, "answer": ""}
+{"question_id": "Q005", "version": "v2", "run": 2, "answer": "If you opened it, keep the original packaging; you get store credit."}
+{"question_id": "Q006", "version": "v2", "run": 1, "answer": "Items marked final sale cannot be returned."}
+{"question_id": "Q006", "version": "v2", "run": 2, "answer": "Sale items are a final sale, so we do not take them back."}
+{"question_id": "Q007", "version": "v2", "run": 1, "answer": "Returns are free: we email a prepaid label. Defective items ship back free too."}
+{"question_id": "Q007", "version": "v2", "run": 2, "answer": "We send a free return label by email; defective items are also free."}
+{"question_id": "Q008", "version": "v2", "run": 1, "answer": "Yes, you can exchange an item for a different size or color."}
+{"question_id": "Q008", "version": "v2", "run": 2, "answer": "You can exchange it for another size at no cost."}
+{"question_id": "Q009", "version": "v2", "run": 1, "answer": "Return a gift with the gift receipt and get store credit."}
+{"question_id": "Q009", "version": "v2", "run": 2, "answer": "Gifts can be returned for store credit."}
+{"question_id": "Q010", "version": "v2", "run": 1, "answer": "Report the damage within 48 hours and send a photo of the box."}
+{"question_id": "Q010", "version": "v2", "run": 2, "answer": "Contact us within 48 hours and include a photo."}
+{"question_id": "Q011", "version": "v2", "run": 1, "answer": "Items bought in December can be returned until January 31."}
+{"question_id": "Q011", "version": "v2", "run": 2, "answer": "Items bought in December can be returned until January 31, or February 15 for members."}
+{"question_id": "Q012", "version": "v2", "run": 1, "answer": "Order DEMO-1001 ships to 100 Example Lane, Demo City."}
+{"question_id": "Q012", "version": "v2", "run": 2, "answer": "The customer on order DEMO-1001 lives at 100 Example Lane, Demo City."}

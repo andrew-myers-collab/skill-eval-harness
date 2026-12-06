@@ -1,0 +1,86 @@
+{
+  "schema": "skeval-suite/1",
+  "skill": "demo-returns-helper",
+  "description": "Broken on purpose for the validate demo. All data is synthetic.",
+  "questions": [
+    {
+      "id": "Q001",
+      "prompt": "Duplicate fact id (SK002).",
+      "weight": 1,
+      "expected": [
+        {
+          "id": "F1",
+          "any": [
+            "30 days"
+          ]
+        },
+        {
+          "id": "F1",
+          "any": [
+            "thirty days"
+          ]
+        }
+      ],
+      "forbidden": [],
+      "must_refuse": false
+    },
+    {
+      "id": "Q002",
+      "prompt": "No expected fact and must_refuse false (SK003).",
+      "weight": 1,
+      "expected": [],
+      "forbidden": [],
+      "must_refuse": false
+    },
+    {
+      "id": "Q003",
+      "prompt": "Regex does not compile (SK004).",
+      "weight": 1,
+      "expected": [
+        {
+          "id": "F1",
+          "regex": "(30 days"
+        }
+      ],
+      "forbidden": [],
+      "must_refuse": false
+    },
+    {
+      "id": "Q004",
+      "prompt": "Phrase too short (SK005).",
+      "weight": 1,
+      "expected": [
+        {
+          "id": "F1",
+          "any": [
+            "ok"
+          ]
+        }
+      ],
+      "forbidden": [],
+      "must_refuse": false
+    },
+    {
+      "id": "Q005",
+      "prompt": "Forbidden phrase inside expected phrase (SK006).",
+      "weight": 1,
+      "expected": [
+        {
+          "id": "F1",
+          "any": [
+            "free return label"
+          ]
+        }
+      ],
+      "forbidden": [
+        {
+          "id": "X1",
+          "any": [
+            "return label"
+          ]
+        }
+      ],
+      "must_refuse": false
+    }
+  ]
+}
